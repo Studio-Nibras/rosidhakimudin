@@ -1,0 +1,4 @@
+import { useRef } from 'react'
+import { useGSAP } from '@gsap/react'
+import { gsap } from '../animations/gsap'
+export default function Marquee(){const ref=useRef(null);useGSAP(()=>{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;gsap.to('.marquee-track',{xPercent:-25,ease:'none',scrollTrigger:{trigger:ref.current,start:'top bottom',end:'bottom top',scrub:1}})}, {scope:ref});return <section className="marquee-section" ref={ref} aria-label="Build, learn, iterate"><div className="marquee-track"><span>BUILD WITH INTENTION ✳ EXPLORE THE UNKNOWN ✳</span><span>BUILD WITH INTENTION ✳ EXPLORE THE UNKNOWN ✳</span></div><div className="marquee-track marquee-track-reverse"><span>THINK IN SYSTEMS ✳ KEEP IT HUMAN ✳</span><span>THINK IN SYSTEMS ✳ KEEP IT HUMAN ✳</span></div></section>}

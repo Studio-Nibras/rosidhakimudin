@@ -1,0 +1,6 @@
+import { useRef } from 'react'
+import { useGSAP } from '@gsap/react'
+import { projects } from '../data/content'
+import ProjectCard from '../components/ProjectCard'
+import { gsap, ScrollTrigger } from '../animations/gsap'
+export default function Work(){const ref=useRef(null);useGSAP(()=>{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;gsap.to('.work-expansion-image',{width:'100%',borderRadius:0,ease:'none',scrollTrigger:{trigger:'.work-expansion',start:'top 75%',end:'bottom 75%',scrub:true}})}, {scope:ref});return <section className="work-section section-pad" id="work" ref={ref}><div className="shell"><div className="section-head"><span className="eyebrow">02 / SELECTED WORK</span><span className="mono">A FEW THINGS I'VE BUILT</span></div><div className="work-intro"><h2 className="section-title">Ideas, meet<br/><em>implementation.</em></h2><p>Some selected projects where I explored problems, made technical decisions, and brought things to life.</p></div></div><div className="work-expansion"><div className="work-expansion-image" role="img" aria-label="Abstract architectural placeholder image"/></div><div className="shell project-list">{projects.map((p,i)=><ProjectCard key={p.slug} project={p} index={i}/>)}</div></section>}
