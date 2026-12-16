@@ -12,7 +12,7 @@ export default function ProjectCard({ project, index }) {
   }
   return <article className={`project-card project-card-${index + 1}`}>
     <Link to={`/work/${project.slug}`} className="project-link" onClick={open}>
-      <div className={`project-media ${project.accent}`} style={{ backgroundImage: `linear-gradient(180deg, transparent 45%, rgba(0,0,0,.18)), url(${project.image})` }}>
+      <div className={`project-media ${project.accent}`} style={{ backgroundImage: `linear-gradient(0deg, rgba(13,15,20,.48) 0%, transparent 58%), linear-gradient(90deg, rgba(13,15,20,.3) 0%, rgba(13,15,20,.04) 100%), url(${project.image})` }}>
         <span className="project-index">({project.number})</span><span className="project-open"><ArrowUpRight/></span>
         <span className="media-caption">SELECTED WORK / {project.year}</span>
       </div>

@@ -30,9 +30,7 @@ export default function Hero() {
   return (
     <section className="hero shell" ref={ref} id="top">
       <div className="hero-topline">
-        <span className="hero-kicker mono">
-          INDEPENDENT DEVELOPER / INDONESIA
-        </span>
+        <span className="hero-kicker mono">SOFTWARE DEVELOPER / INDONESIA</span>
         <span className="hero-kicker mono">
           AVAILABLE FOR INTERNSHIP OPPORTUNITIES ↗
         </span>
@@ -47,7 +45,7 @@ export default function Hero() {
             </h1>
           </div>
           <div className="hero-copy">
-            <span className="eyebrow">ROSYID / SOFTWARE DEVELOPER</span>
+            <span className="eyebrow">ROSID / SOFTWARE DEVELOPER</span>
             <p>
               Turning ideas into useful products, thoughtful interfaces, and
               systems that hold up.

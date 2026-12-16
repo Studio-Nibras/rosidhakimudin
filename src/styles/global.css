@@ -646,7 +646,7 @@ button {
   position: relative;
   aspect-ratio: 1.18;
   background-size: cover;
-  background-position: center;
+  background-position: left center;
   overflow: hidden;
   transition: transform .7s cubic-bezier(.2,.7,.2,1), filter .4s;
   background-color: #292929;
@@ -1019,9 +1019,31 @@ button {
   letter-spacing: .08em;
 }
 
-.footer-bottom div {
-  display:flex;
-  gap:20px;
+.footer-bottom .footer-social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-social-link {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--muted);
+  transition: color .2s ease, border-color .2s ease;
+}
+
+.footer-social-link:hover {
+  color: var(--blue);
+  border-color: var(--blue);
+}
+
+.footer-social-link svg {
+  width: 21px;
+  height: 21px;
 }
 
 .detail-page {
@@ -1074,6 +1096,10 @@ button {
   line-height: 1.8;
   color: #666;
   margin-top: 40px;
+}
+
+.detail-project-link {
+  margin-top: 20px;
 }
 
 .detail-image {
@@ -1251,7 +1277,7 @@ button {
 
   .menu-line {
     display: block;
-    height: 1px;
+    height: 2px;
     background: currentColor;
     transition: width .3s ease, transform .3s ease;
   }

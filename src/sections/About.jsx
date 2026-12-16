@@ -17,8 +17,8 @@ export default function About() {
         <Reveal delay={0.12}>
           <div className="about-copy">
             <p className="lead">
-              I enjoy turning ideas into useful digital products — and
-              understanding the systems that make them work.
+              I turn concepts into functional products, driven by curiosity
+              about the technology powering them.
             </p>
             <p>
               My work moves between frontend interfaces, backend logic,

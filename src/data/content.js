@@ -1,6 +1,7 @@
 export const projects = [
   {
     slug: "noteflow",
+    projectUrl: "https://noteflow-fe.vercel.app/",
     number: "01",
     name: "NoteFlow",
     category: "PRODUCTIVITY / EDTECH",
@@ -16,12 +17,12 @@ export const projects = [
       "Built a React application backed by an Express API, integrated Supabase authentication and data access, and implemented learning features including workspace tools and multiplayer quiz flows.",
     outcome:
       "A deployed full-stack application with authenticated user workflows and a serverless backend architecture.",
-    image:
-      "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1600&q=85",
+    image: "/images/noteflow.webp",
     accent: "paper",
   },
   {
     slug: "hmif-website",
+    projectUrl: "https://hmif-website.vercel.app/",
     number: "02",
     name: "HMIF Website",
     category: "ORGANIZATION / CMS",
@@ -37,30 +38,29 @@ export const projects = [
       "Developed a React frontend, Express API, database-backed content management, administrator authentication, and media handling through Cloudinary.",
     outcome:
       "A deployed website and CMS with public content pages and protected administration workflows.",
-    image:
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=85",
+    image: "/images/hmif.webp",
     accent: "architecture",
   },
   {
-    slug: "hmif-website",
+    slug: "dietmate",
+    projectUrl: "https://diet-mate-two.vercel.app/",
     number: "03",
-    name: "HMIF Website",
-    category: "ORGANIZATION / CMS",
+    name: "DietMate",
+    category: "HEALTH / WEB APPLICATION",
     year: "2026",
-    tagline: "An official digital home for a community.",
+    tagline: "Making healthier choices easier to understand.",
     description:
-      "An official organization website with a public-facing experience and an administrative CMS for managing content.",
-    role: "Full-stack development",
-    stack: ["React", "Express.js", "MySQL", "TiDB", "Cloudinary", "Vercel"],
+      "A web-based diet and health assessment platform designed to provide users with an accessible digital experience for understanding their dietary and health-related needs.",
+    role: "Frontend development",
+    stack: ["HTML", "Tailwind CSS", "JavaScript"],
     challenge:
-      "The organization needed a maintainable website where public information could be presented clearly and administrators could manage content without editing code.",
+      "Presenting health-related information through an interface that is accessible, easy to navigate, and understandable for users with different levels of familiarity with nutrition.",
     approach:
-      "Developed a React frontend, Express API, database-backed content management, administrator authentication, and media handling through Cloudinary.",
+      "Developed the frontend experience using HTML, CSS, Bootstrap, and JavaScript, focusing on interface structure, responsive layouts, and interactive user experiences.",
     outcome:
-      "A deployed website and CMS with public content pages and protected administration workflows.",
-    image:
-      "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=85",
-    accent: "architecture",
+      "A web-based health assessment experience that demonstrates the application of frontend development to a health-oriented digital product.",
+    image: "/images/dietmate.webp",
+    accent: "health",
   },
 ];
 
@@ -73,11 +73,11 @@ export const experiences = [
       "Supporting organizational direction, coordination, and execution across teams.",
   },
   {
-    role: "Vice Chairman",
-    org: "SOCHA",
-    period: "2025 — 2026",
+    role: "Head of Information & Communication Division",
+    org: "UKMI KYAI MOJO",
+    period: "2025 — PRESENT",
     detail:
-      "Collaborating with a team to coordinate initiatives and community activities.",
+      "Overseeing organizational communications, digital media, and information management to support effective outreach and engagement.",
   },
   {
     role: "Project Lead",

@@ -35,11 +35,21 @@ export default function Nav() {
         return;
       }
 
-      const lastLink = document.querySelector("#mobile-navigation a:last-of-type");
-      if (event.key === "Tab" && event.shiftKey && document.activeElement === toggleRef.current) {
+      const lastLink = document.querySelector(
+        "#mobile-navigation a:last-of-type",
+      );
+      if (
+        event.key === "Tab" &&
+        event.shiftKey &&
+        document.activeElement === toggleRef.current
+      ) {
         event.preventDefault();
         lastLink?.focus();
-      } else if (event.key === "Tab" && !event.shiftKey && document.activeElement === lastLink) {
+      } else if (
+        event.key === "Tab" &&
+        !event.shiftKey &&
+        document.activeElement === lastLink
+      ) {
         event.preventDefault();
         toggleRef.current?.focus();
       }
@@ -57,7 +67,9 @@ export default function Nav() {
 
   return (
     <>
-      <header className={`nav-wrap${scrolled ? " is-scrolled" : ""}${open ? " is-open" : ""}`}>
+      <header
+        className={`nav-wrap${scrolled ? " is-scrolled" : ""}${open ? " is-open" : ""}`}
+      >
         <nav className="nav shell">
           <Link to="/" className="wordmark" onClick={() => setOpen(false)}>
             ROSID<span>®</span>
@@ -68,7 +80,7 @@ export default function Nav() {
                 {l.label}
               </a>
             ))}
-            <a className="nav-cta" href="mailto:hello@rosyid.dev">
+            <a className="nav-cta" href="mailto:rosidhakimudin@gmail.com">
               LET'S TALK <ArrowUpRight size={13} />
             </a>
           </div>
@@ -109,7 +121,7 @@ export default function Nav() {
           ))}
         </nav>
         <div className="mobile-menu-footer mono">
-          <span>INDEPENDENT DEVELOPER</span>
+          <span>SOFTWARE DEVELOPER</span>
           <span>INDONESIA</span>
         </div>
       </div>
