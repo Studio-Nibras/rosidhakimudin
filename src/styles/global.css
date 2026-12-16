@@ -452,8 +452,7 @@ button {
   height: 100%;
   display: grid;
   place-items: center;
-  pointer-events: auto;
-  touch-action: pan-y;
+  pointer-events: none;
   transform: translateX(-50%);
 }
 
@@ -466,44 +465,24 @@ button {
   filter: blur(18px);
 }
 
-.orb {
+.orb-image {
   position: relative;
-  width: 54%;
-  aspect-ratio: 1;
-  border-radius: 42% 58% 63% 37% / 42% 39% 61% 58%;
-  background: linear-gradient(135deg, #dbe3ff 0%, var(--blue) 35%, #172d99 62%, #a9baff 100%);
-  box-shadow: inset -24px -28px 45px #0b1c6c99, inset 18px 16px 32px #dfe6ff, 25px 45px 65px #0008;
-  transform: rotate(-24deg);
-  filter: contrast(1.08);
+  z-index: 1;
+  width: min(82%, 680px);
+  height: auto;
+  object-fit: contain;
+  animation: hero-image-float 6s ease-in-out infinite;
 }
 
-.orb:before {
-  content: '';
-  position: absolute;
-  inset: 14%;
-  border-radius: 50%;
-  border: 1px solid #fff8;
-  transform: rotateX(65deg) rotateZ(-25deg) scale(1.25);
-}
+@keyframes hero-image-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
 
-.orb-inner {
-  position: absolute;
-  inset: 24%;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 28%, #dbe3ff, var(--blue) 38%, #101d63 72%);
-  box-shadow: inset 8px 10px 20px #fff8, inset -15px -12px 24px #0009;
-}
-
-.orb-shine {
-  position:absolute;
-  left:18%;
-  top:12%;
-  width:28%;
-  height:10%;
-  border-radius:50%;
-  background:#fff;
-  filter:blur(9px);
-  transform:rotate(-42deg);
+  50% {
+    transform: translateY(-12px);
+  }
 }
 
 .orb-label {
@@ -1231,26 +1210,6 @@ button {
 
 .experience-stack > div:nth-child(3) .experience-card {
   top: 154px;
-}
-
-.orb-stage canvas {
-  position: relative !important;
-  z-index: 1;
-  width: 100% !important;
-  height: 100% !important;
-}
-
-.orb-fallback {
-  display: grid;
-  place-items: center;
-  width: 78%;
-  aspect-ratio: 2.8;
-  color: var(--blue);
-  font-family: var(--display);
-  font-size: clamp(3rem, 8vw, 7rem);
-  font-weight: 700;
-  letter-spacing: -.08em;
-  text-shadow: 4px 5px 0 #172d99;
 }
 
 @media (max-width: 800px) {

@@ -3,7 +3,22 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": {"dev":"vite --host 0.0.0.0", "build":"vite build", "preview":"vite preview --host 0.0.0.0"},
-  "dependencies": {"@gsap/react":"^2.1.2", "@react-three/drei":"^10.0.7", "@react-three/fiber":"^9.1.2", "gsap":"^3.13.0", "lenis":"^1.3.4", "lucide-react":"^0.468.0", "react":"^19.0.0", "react-dom":"^19.0.0", "react-router-dom":"^7.1.5", "three":"^0.173.0"},
-  "devDependencies": {"@vitejs/plugin-react":"^4.3.4", "vite":"^6.1.0"}
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.4",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.1.0"
+  }
 }
