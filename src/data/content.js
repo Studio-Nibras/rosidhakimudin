@@ -84,7 +84,7 @@ export const experiences = [
     org: "STEMREACH 1.0",
     period: "2025",
     detail:
-      "Leading a cross-border Indonesia–Malaysia initiative, coordinating team collaboration, program planning, and execution to foster international engagement in STEM education.",
+      "Representing UNIBA Surakarta as the project lead, coordinating the university's team and collaborating with UTP Malaysia to support the successful execution of a cross-border STEM initiative.",
   },
 ];
 
