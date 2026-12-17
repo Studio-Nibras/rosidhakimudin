@@ -21,10 +21,18 @@ export default function Footer() {
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} ROSID HAKIMUDIN</span>
         <div>
-          <a href="https://github.com/" target="_blank" rel="noreferrer">
+          <a
+            href="https://github.com/Studio-Nibras"
+            target="_blank"
+            rel="noreferrer"
+          >
             GITHUB ↗
           </a>
-          <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
+          <a
+            href="https://www.linkedin.com/in/rosid-hakimudin-213a52329?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            target="_blank"
+            rel="noreferrer"
+          >
             LINKEDIN ↗
           </a>
         </div>
