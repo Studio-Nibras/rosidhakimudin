@@ -919,6 +919,12 @@ button {
   color: var(--soft-blue);
 }
 
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .contact-button {
   display: inline-flex;
   align-items: center;

@@ -15,9 +15,19 @@ export default function Contact() {
             <em>problem to solve?</em>
           </h2>
         </Reveal>
-        <a className="contact-button" href="mailto:rosidhakimudin@gmail.com">
-          LET'S TALK <ArrowUpRight />
-        </a>
+        <div className="contact-actions">
+          <a className="contact-button" href="mailto:rosidhakimudin@gmail.com">
+            EMAIL ME <ArrowUpRight />
+          </a>
+          <a
+            className="contact-button"
+            href="https://wa.me/6281918438674"
+            target="_blank"
+            rel="noreferrer"
+          >
+            WA ME <ArrowUpRight />
+          </a>
+        </div>
         <p>
           I'm always interested in thoughtful teams, meaningful products, and
           opportunities to grow as an engineer.
